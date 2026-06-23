@@ -25,6 +25,10 @@
 
 */
 
+/***********************************/
+/* MAIN */
+/***********************************/
+
 * {
   margin: 0;
   padding: 0;
@@ -39,18 +43,11 @@ body {
   font-weight: 400;
   color: #555;
 }
-.section-hero {
-  background-color: #fdf2e9;
-  padding: 9.6rem;
-}
-.hero {
-  max-width: 130rem;
-  margin: 0 auto;
-  display: grid;
-  gap: 9.6rem;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-}
+
+/***********************************/
+/* GENERAL REUSABLE CONTENT */
+/***********************************/
+
 .heading-primary {
   color: #333;
   font-size: 5.2rem;
@@ -58,19 +55,14 @@ body {
   letter-spacing: -1px;
   margin-bottom: 3.2rem;
 }
-.hero-description {
-  color: #333;
-  font-size: 2rem;
-  line-height: 1.5;
-  margin-bottom: 4.8rem;
-}
+
 .btn:link,
 .btn:visited {
   display: inline-block;
   font-size: 1.6rem;
   text-decoration: none;
   padding: 1.6rem 3.2rem;
-  border-radius: 1rem;
+  border-radius: 10px;
   transition: background-color 0.3s;
 }
 
@@ -84,9 +76,6 @@ body {
   background-color: #cf711f;
   color: #fff;
 }
-.margin-right-hc {
-  margin-right: 2.4rem !important;
-}
 
 .btn--outline:link,
 .btn--outline:visited {
@@ -97,6 +86,86 @@ body {
 .btn--outline:active {
   background-color: #e6e6e6;
   color: #555;
+}
+
+.margin-right-hc {
+  margin-right: 2.4rem !important;
+}
+
+/***********************************/
+/* HEADER SECTION */
+/***********************************/
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fdf2e9;
+  height: 9.6rem;
+  padding: 0 6.4rem;
+}
+
+.Omnifood-logo {
+  height: 2.4rem;
+}
+
+.main-nav-list {
+  display: flex;
+  align-items: center;
+  gap: 1.6rem;
+  list-style: none;
+}
+
+.main-nav-link:link,
+.main-nav-link:visited {
+  display: inline-block;
+  color: #333;
+  font-size: 1.8rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.main-nav-link:hover,
+.main-nav-link:active {
+  color: #cf711f;
+}
+
+.nav-cta:link,
+.nav-cta:visited {
+  padding: 1.2rem 2.4rem;
+  border-radius: 10px;
+  background-color: #e67e22;
+  color: #fff;
+}
+
+.nav-cta:hover,
+.nav-cta:active {
+  background-color: #cf711f;
+}
+
+/***********************************/
+/* HERO SECTION */
+/***********************************/
+
+.section-hero {
+  background-color: #fdf2e9;
+  padding: 3.2rem;
+}
+.hero {
+  max-width: 130rem;
+  margin: 0 auto;
+  display: grid;
+  gap: 9.6rem;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+.hero-description {
+  color: #333;
+  font-size: 2rem;
+  line-height: 1.5;
+  margin-bottom: 4.8rem;
 }
 
 .reviewers {
