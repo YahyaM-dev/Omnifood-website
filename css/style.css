@@ -99,6 +99,28 @@ body {
   color: #555;
 }
 
+.reviewers {
+  display: flex;
+  align-items: center;
+  margin-top: 3.2rem;
+  gap: 3.2rem;
+}
+.customer-img {
+  width: 4.4rem;
+  height: 4.4rem;
+  border-radius: 50%;
+  margin-left: -1.6rem;
+  border: 3px solid #fdf2e9;
+}
+.reviewers p {
+  font-size: 1.6rem;
+  color: #333;
+}
+.reviewers p span {
+  color: #cf711f;
+  font-weight: 700;
+}
+
 .hero-img {
   width: 100%;
 }
